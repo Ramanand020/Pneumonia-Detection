@@ -6,7 +6,7 @@ from PIL import Image, ImageOps
 model=load_model('our_model.h5') #Loading our model
 
 # Paths for testing
-img_path = r'C:\Users\RJ\OneDrive\Desktop\RSNA Pneumonia Detection\Pneumonia Detection Dataset\chest_xray\test\PNEUMONIA\person1_virus_5.jpeg'
+img_path = r'C:\Users\RJ\OneDrive\Desktop\RSNA Pneumonia Detection\Pneumonia Detection Dataset\chest_xray\test\PNEUMONIA\person1_virus_13.jpeg'
 
 # Load image and pad to preserve aspect ratio (prevents distortion)
 img = Image.open(img_path)
